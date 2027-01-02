@@ -1,5 +1,5 @@
 {
-    "version": "0.26.0",
+    "version": "0.27.0",
     "description": "A portable DNS resolver in a single binary.",
     "homepage": "https://numa.rs",
     "license": "MIT",
@@ -9,8 +9,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/razvandimescu/numa/releases/download/v0.26.0/numa-windows-x86_64.zip",
-            "hash": "7c2bb38677c2d12115f6c0b66e1e0fe7f07f0371f833894c6211045a000b4535"
+            "url": "https://github.com/razvandimescu/numa/releases/download/v0.27.0/numa-windows-x86_64.zip",
+            "hash": "40908fcd7aedc2b32fe9d985d1b2059c5bacfe81887e8d1b537ad62ba9f5a23f"
         }
     },
     "bin": "numa.exe",
